@@ -17,7 +17,7 @@ based devices speaking the RCT TCP protocol on port 8899) and publishes them to 
 
 ## Published values
 
-The script reads 23 object IDs (battery SOC, PV voltages/power, AC power, battery
+The script reads 23 example object IDs (battery SOC, PV voltages/power, AC power, battery
 power/voltage/temperature, household load, grid power, daily/monthly energies) and
 publishes each as a float to:
 
@@ -26,7 +26,7 @@ solar/<OBJECT_ID in hex>        e.g.  solar/959930BF
 ```
 
 The object list is defined at the top of [`rct2mqtt.py`](rct2mqtt.py) and can be
-extended freely.
+extended freely. Find the full object list in RCT documentation.
 
 ## Requirements
 
